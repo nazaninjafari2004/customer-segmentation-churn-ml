@@ -1,0 +1,801 @@
+CustomerID,Tenure_Months,Monthly_Spend_USD,Support_Tickets_Count,Days_Since_Last_Purchase,Discount_Usage_Rate,Subscription_Tier,Payment_Method,Churn
+USER-2001,39.0,131.43,4.0,9.0,0.23,Standard,Credit Card,0
+USER-2002,52.0,51.6,1.0,106.0,0.34,Premium,PayPal,0
+USER-2003,29.0,15.0,6.0,95.0,0.31,Basic,PayPal,1
+USER-2004,15.0,,2.0,7.0,0.28,Basic,Bank Transfer,0
+USER-2005,43.0,49.32,3.0,68.0,0.03,Basic,PayPal,0
+USER-2006,8.0,114.12,3.0,19.0,0.32,Premium,Bank Transfer,0
+USER-2007,21.0,59.65,2.0,106.0,0.38,Basic,Bank Transfer,1
+USER-2008,39.0,19.35,1.0,94.0,0.5,Basic,PayPal,1
+USER-2009,58.0,64.9,5.0,31.0,0.01,Standard,PayPal,0
+USER-2010,19.0,32.78,2.0,35.0,0.37,Premium,PayPal,0
+USER-2011,23.0,140.66,1.0,57.0,0.29,,Bank Transfer,0
+USER-2012,11.0,101.51,2.0,85.0,0.22,Standard,PayPal,1
+USER-2013,11.0,107.66,5.0,61.0,0.06,Basic,Credit Card,1
+USER-2014,24.0,103.76,1.0,31.0,0.2,Standard,PayPal,0
+USER-2015,53.0,114.41,3.0,83.0,0.18,,Credit Card,0
+USER-2016,36.0,124.67,1.0,95.0,0.15,Premium,Credit Card,0
+USER-2017,40.0,66.11,1.0,53.0,0.37,Basic,Credit Card,0
+USER-2018,24.0,35.3,4.0,32.0,0.35,Basic,PayPal,0
+USER-2019,3.0,55.36,0.0,,0.29,Basic,Bank Transfer,1
+USER-2020,22.0,83.42,5.0,59.0,0.47,Basic,Credit Card,1
+USER-2021,53.0,15.0,3.0,,0.17,Premium,Credit Card,1
+USER-2022,2.0,125.0,3.0,10.0,0.12,Basic,Credit Card,1
+USER-2023,24.0,18.61,0.0,,0.33,Standard,PayPal,0
+USER-2024,44.0,105.97,3.0,66.0,0.1,Basic,Credit Card,0
+USER-2025,30.0,79.12,0.0,60.0,0.16,Basic,Credit Card,0
+USER-2026,38.0,94.98,4.0,88.0,0.11,Standard,Credit Card,1
+USER-2027,2.0,68.48,1.0,17.0,0.03,Basic,Credit Card,1
+USER-2028,21.0,92.6,3.0,96.0,0.41,Basic,Credit Card,1
+USER-2029,33.0,68.48,4.0,16.0,0.13,Standard,PayPal,0
+USER-2030,12.0,65.53,2.0,16.0,0.24,Standard,Credit Card,0
+USER-2031,58.0,53.6,1.0,46.0,0.02,Basic,PayPal,0
+USER-2032,22.0,138.4,3.0,39.0,0.35,Premium,Credit Card,0
+USER-2033,44.0,97.84,1.0,117.0,0.17,Standard,Credit Card,0
+USER-2034,25.0,92.33,2.0,31.0,0.37,Standard,Credit Card,1
+USER-2035,49.0,54.36,1.0,107.0,0.21,Basic,PayPal,1
+USER-2036,27.0,76.78,1.0,88.0,0.1,Basic,Bank Transfer,1
+USER-2037,59.0,50.45,3.0,1.0,0.26,Basic,Bank Transfer,0
+USER-2038,42.0,67.81,1.0,11.0,0.07,Basic,PayPal,0
+USER-2039,28.0,42.68,3.0,119.0,0.22,Basic,Credit Card,1
+USER-2040,16.0,140.62,4.0,85.0,0.16,Premium,Bank Transfer,1
+USER-2041,15.0,58.51,2.0,4.0,0.46,Standard,PayPal,0
+USER-2042,47.0,54.37,4.0,71.0,0.03,Basic,Credit Card,0
+USER-2043,51.0,38.6,2.0,26.0,0.35,Standard,Bank Transfer,0
+USER-2044,44.0,58.01,2.0,111.0,0.09,Basic,Credit Card,1
+USER-2045,55.0,67.68,1.0,50.0,0.16,Standard,Credit Card,0
+USER-2046,52.0,83.27,3.0,12.0,0.21,Standard,Credit Card,0
+USER-2047,57.0,62.41,2.0,95.0,0.45,Standard,Credit Card,1
+USER-2048,3.0,28.98,3.0,81.0,0.12,Premium,PayPal,1
+USER-2049,37.0,31.99,3.0,97.0,0.05,Basic,Credit Card,1
+USER-2050,51.0,108.79,3.0,75.0,0.16,Standard,Credit Card,0
+USER-2051,7.0,80.7,2.0,92.0,0.05,Premium,Credit Card,1
+USER-2052,21.0,107.71,3.0,96.0,0.06,Standard,PayPal,1
+USER-2053,9.0,112.31,0.0,65.0,0.29,Standard,PayPal,1
+USER-2054,39.0,90.29,3.0,47.0,0.03,Premium,Credit Card,0
+USER-2055,18.0,41.89,1.0,92.0,0.02,Basic,Credit Card,1
+USER-2056,4.0,91.64,0.0,53.0,0.36,Premium,Credit Card,0
+USER-2057,25.0,133.99,1.0,106.0,0.18,Basic,Bank Transfer,1
+USER-2058,14.0,69.34,2.0,71.0,0.06,Standard,Credit Card,1
+USER-2059,50.0,96.92,2.0,2.0,0.13,Premium,Credit Card,0
+USER-2060,58.0,84.52,3.0,106.0,0.32,Basic,Credit Card,1
+USER-2061,9.0,133.03,3.0,24.0,0.14,Standard,PayPal,0
+USER-2062,26.0,61.28,2.0,4.0,0.25,Basic,PayPal,0
+USER-2063,53.0,125.37,4.0,108.0,0.06,,Credit Card,0
+USER-2064,2.0,71.87,2.0,19.0,0.29,Premium,Credit Card,1
+USER-2065,20.0,60.7,0.0,26.0,0.16,Standard,Credit Card,0
+USER-2066,28.0,88.85,1.0,75.0,0.31,Standard,Bank Transfer,1
+USER-2067,47.0,96.99,5.0,40.0,0.4,Premium,Bank Transfer,0
+USER-2068,7.0,151.9,1.0,50.0,0.31,Basic,PayPal,1
+USER-2069,44.0,96.18,6.0,43.0,0.15,Basic,PayPal,1
+USER-2070,8.0,91.76,2.0,75.0,0.13,Standard,Credit Card,1
+USER-2071,47.0,140.87,0.0,109.0,0.16,Basic,PayPal,0
+USER-2072,35.0,106.04,1.0,67.0,0.08,Basic,PayPal,0
+USER-2073,14.0,62.45,5.0,12.0,0.09,Basic,Credit Card,1
+USER-2074,17.0,132.46,0.0,67.0,0.4,Basic,Bank Transfer,0
+USER-2075,36.0,59.11,2.0,106.0,0.19,Premium,Credit Card,1
+USER-2076,50.0,62.28,1.0,27.0,0.22,Standard,Credit Card,0
+USER-2077,40.0,55.3,1.0,113.0,0.3,Standard,PayPal,1
+USER-2078,4.0,52.23,3.0,54.0,0.29,Basic,PayPal,1
+USER-2079,2.0,96.66,1.0,66.0,0.03,Basic,PayPal,1
+USER-2080,6.0,75.97,2.0,49.0,0.42,Basic,Credit Card,1
+USER-2081,54.0,15.0,3.0,16.0,0.09,Standard,Bank Transfer,0
+USER-2082,42.0,75.61,1.0,2.0,0.36,Standard,PayPal,0
+USER-2083,4.0,66.87,2.0,60.0,0.39,Premium,Credit Card,1
+USER-2084,54.0,116.25,4.0,54.0,0.36,Standard,Bank Transfer,0
+USER-2085,29.0,65.29,2.0,30.0,0.29,Standard,PayPal,0
+USER-2086,18.0,173.87,2.0,84.0,0.01,Standard,Credit Card,0
+USER-2087,26.0,133.89,1.0,38.0,0.18,Premium,PayPal,0
+USER-2088,44.0,71.35,3.0,28.0,0.3,Standard,Credit Card,0
+USER-2089,34.0,125.24,3.0,25.0,0.19,Basic,Credit Card,0
+USER-2090,10.0,103.38,1.0,96.0,0.43,Standard,Credit Card,1
+USER-2091,36.0,93.17,0.0,10.0,0.15,Standard,Bank Transfer,0
+USER-2092,14.0,113.09,1.0,60.0,0.15,Standard,Credit Card,0
+USER-2093,31.0,86.89,2.0,42.0,0.13,Basic,PayPal,0
+USER-2094,48.0,93.41,1.0,40.0,0.17,,Credit Card,0
+USER-2095,15.0,113.82,4.0,97.0,0.28,Premium,PayPal,1
+USER-2096,8.0,156.84,3.0,77.0,0.35,Basic,PayPal,1
+USER-2097,14.0,93.79,0.0,105.0,0.33,Premium,PayPal,1
+USER-2098,23.0,69.12,3.0,118.0,0.4,Basic,Credit Card,1
+USER-2099,57.0,15.0,2.0,42.0,0.44,Basic,PayPal,0
+USER-2100,40.0,153.65,4.0,47.0,0.41,Basic,Bank Transfer,0
+USER-2101,21.0,,2.0,37.0,0.01,Basic,PayPal,1
+USER-2102,16.0,103.72,1.0,118.0,0.37,Premium,Credit Card,1
+USER-2103,45.0,151.71,2.0,80.0,0.1,Basic,Bank Transfer,0
+USER-2104,18.0,92.97,0.0,109.0,0.07,Basic,Credit Card,1
+USER-2105,47.0,78.19,3.0,22.0,0.32,Basic,PayPal,0
+USER-2106,53.0,,0.0,57.0,0.16,Basic,Bank Transfer,0
+USER-2107,24.0,101.13,2.0,84.0,0.03,Basic,Credit Card,0
+USER-2108,26.0,105.51,5.0,114.0,0.07,Standard,Credit Card,1
+USER-2109,25.0,31.69,2.0,107.0,0.0,Basic,Credit Card,1
+USER-2110,45.0,127.21,1.0,27.0,0.45,Premium,PayPal,0
+USER-2111,41.0,98.15,3.0,41.0,0.01,,PayPal,0
+USER-2112,29.0,36.99,2.0,80.0,0.1,Basic,Credit Card,1
+USER-2113,15.0,101.98,1.0,34.0,0.21,Premium,Credit Card,0
+USER-2114,45.0,15.0,0.0,,0.18,Basic,Credit Card,0
+USER-2115,1.0,166.97,4.0,90.0,0.46,Basic,Credit Card,1
+USER-2116,25.0,46.44,1.0,89.0,0.02,Basic,Credit Card,1
+USER-2117,7.0,141.41,4.0,66.0,0.26,Basic,Bank Transfer,1
+USER-2118,9.0,56.55,0.0,12.0,0.34,Standard,Credit Card,0
+USER-2119,24.0,104.61,1.0,40.0,0.47,Standard,Bank Transfer,0
+USER-2120,1.0,53.08,0.0,73.0,0.31,Basic,PayPal,1
+USER-2121,44.0,119.9,2.0,76.0,0.4,Standard,Credit Card,0
+USER-2122,8.0,76.76,1.0,90.0,0.04,Basic,PayPal,1
+USER-2123,24.0,101.37,3.0,73.0,0.19,Standard,PayPal,1
+USER-2124,11.0,85.53,4.0,,0.19,Basic,Credit Card,1
+USER-2125,51.0,37.2,2.0,96.0,0.44,Basic,Credit Card,1
+USER-2126,17.0,102.64,3.0,98.0,0.08,Basic,Credit Card,1
+USER-2127,8.0,67.39,0.0,48.0,0.08,Basic,Credit Card,0
+USER-2128,35.0,121.59,2.0,20.0,0.16,Standard,Credit Card,0
+USER-2129,35.0,76.74,2.0,39.0,0.03,Premium,Credit Card,0
+USER-2130,33.0,82.31,1.0,60.0,0.09,Basic,Credit Card,0
+USER-2131,59.0,143.9,2.0,66.0,0.48,Standard,Credit Card,0
+USER-2132,5.0,168.36,2.0,65.0,0.21,Standard,Credit Card,0
+USER-2133,42.0,112.51,2.0,51.0,0.32,Premium,Credit Card,0
+USER-2134,39.0,74.95,1.0,36.0,0.36,Basic,Credit Card,0
+USER-2135,58.0,71.89,3.0,24.0,0.18,,Bank Transfer,0
+USER-2136,41.0,56.35,4.0,118.0,0.07,Premium,Credit Card,1
+USER-2137,28.0,63.12,3.0,27.0,0.1,Standard,PayPal,0
+USER-2138,7.0,75.42,4.0,2.0,0.16,Basic,Credit Card,1
+USER-2139,9.0,153.75,5.0,31.0,0.32,Basic,Bank Transfer,1
+USER-2140,8.0,78.1,6.0,57.0,0.2,Basic,Credit Card,1
+USER-2141,12.0,42.09,1.0,78.0,0.0,Standard,Bank Transfer,1
+USER-2142,34.0,86.46,2.0,66.0,0.26,Standard,PayPal,1
+USER-2143,33.0,91.23,1.0,29.0,0.46,Basic,Credit Card,0
+USER-2144,48.0,86.25,0.0,15.0,0.41,Standard,Bank Transfer,0
+USER-2145,55.0,112.99,1.0,12.0,0.41,Standard,PayPal,0
+USER-2146,23.0,87.42,1.0,101.0,0.4,Standard,Credit Card,1
+USER-2147,24.0,111.91,3.0,28.0,0.16,Standard,PayPal,0
+USER-2148,37.0,57.69,1.0,84.0,0.38,Premium,Bank Transfer,0
+USER-2149,35.0,147.33,2.0,103.0,0.07,Basic,Credit Card,0
+USER-2150,44.0,93.84,3.0,24.0,0.33,Premium,Credit Card,0
+USER-2151,40.0,99.01,2.0,21.0,0.32,Basic,PayPal,0
+USER-2152,22.0,57.54,3.0,10.0,0.01,Basic,PayPal,0
+USER-2153,27.0,101.51,3.0,110.0,0.39,Basic,Bank Transfer,1
+USER-2154,35.0,107.79,2.0,78.0,0.45,Basic,PayPal,0
+USER-2155,1.0,,0.0,101.0,0.13,Basic,Credit Card,1
+USER-2156,35.0,26.93,4.0,18.0,0.41,Basic,Bank Transfer,0
+USER-2157,37.0,95.28,2.0,88.0,0.04,Premium,Credit Card,0
+USER-2158,47.0,67.89,5.0,14.0,0.3,Basic,Credit Card,0
+USER-2159,14.0,94.1,2.0,34.0,0.24,Standard,PayPal,1
+USER-2160,3.0,39.81,6.0,58.0,0.27,Basic,PayPal,1
+USER-2161,1.0,30.38,2.0,,0.46,Premium,Credit Card,1
+USER-2162,5.0,92.23,2.0,22.0,0.44,Standard,PayPal,0
+USER-2163,26.0,72.76,3.0,70.0,0.39,Basic,Credit Card,1
+USER-2164,55.0,15.0,3.0,36.0,0.14,Standard,Credit Card,0
+USER-2165,14.0,132.01,0.0,45.0,0.46,Standard,Bank Transfer,0
+USER-2166,39.0,39.23,1.0,36.0,0.05,Standard,Credit Card,0
+USER-2167,27.0,175.07,3.0,22.0,0.43,Standard,Credit Card,0
+USER-2168,9.0,63.16,1.0,78.0,0.16,Standard,Credit Card,1
+USER-2169,15.0,99.05,0.0,80.0,0.03,Standard,Bank Transfer,0
+USER-2170,15.0,142.64,1.0,61.0,0.33,Basic,Credit Card,0
+USER-2171,26.0,136.78,4.0,,0.12,Basic,Credit Card,0
+USER-2172,42.0,154.51,1.0,56.0,0.12,Premium,PayPal,0
+USER-2173,13.0,31.69,1.0,89.0,0.15,Basic,Credit Card,1
+USER-2174,51.0,45.24,3.0,96.0,0.03,Standard,Credit Card,0
+USER-2175,32.0,92.91,1.0,33.0,0.09,Basic,PayPal,0
+USER-2176,39.0,114.39,2.0,45.0,0.0,Standard,Credit Card,0
+USER-2177,49.0,84.61,2.0,36.0,0.22,Premium,Bank Transfer,0
+USER-2178,52.0,27.67,5.0,20.0,0.04,Basic,Credit Card,0
+USER-2179,32.0,102.38,2.0,18.0,0.34,Basic,Credit Card,0
+USER-2180,4.0,78.2,3.0,38.0,0.12,Standard,Credit Card,1
+USER-2181,30.0,77.78,0.0,67.0,0.47,Premium,Credit Card,0
+USER-2182,37.0,15.0,2.0,23.0,0.44,Basic,PayPal,0
+USER-2183,23.0,112.91,3.0,96.0,0.14,Basic,Credit Card,1
+USER-2184,39.0,90.08,3.0,109.0,0.39,Premium,Credit Card,1
+USER-2185,45.0,147.83,3.0,16.0,0.4,Standard,PayPal,0
+USER-2186,15.0,82.39,1.0,59.0,0.49,Basic,PayPal,0
+USER-2187,43.0,104.82,1.0,69.0,0.3,Basic,Credit Card,0
+USER-2188,29.0,114.11,3.0,68.0,0.04,Standard,Credit Card,1
+USER-2189,36.0,23.88,1.0,21.0,0.32,Basic,Credit Card,0
+USER-2190,13.0,176.58,4.0,104.0,0.31,Basic,Credit Card,1
+USER-2191,32.0,69.92,4.0,115.0,0.32,Premium,Credit Card,1
+USER-2192,7.0,102.31,1.0,78.0,0.15,Basic,PayPal,1
+USER-2193,59.0,107.42,1.0,103.0,0.43,Standard,Bank Transfer,0
+USER-2194,51.0,,5.0,95.0,0.48,Basic,Credit Card,1
+USER-2195,22.0,149.64,1.0,78.0,0.11,Standard,Credit Card,0
+USER-2196,28.0,94.31,3.0,70.0,0.04,Standard,Credit Card,0
+USER-2197,2.0,77.53,1.0,12.0,0.1,Basic,Credit Card,0
+USER-2198,42.0,89.85,1.0,16.0,0.41,Standard,Credit Card,0
+USER-2199,45.0,111.75,1.0,81.0,0.34,Basic,Bank Transfer,0
+USER-2200,57.0,85.38,2.0,109.0,0.32,Premium,PayPal,0
+USER-2201,53.0,115.87,2.0,87.0,0.2,Premium,Bank Transfer,0
+USER-2202,6.0,26.03,4.0,14.0,0.29,Basic,Bank Transfer,1
+USER-2203,28.0,58.82,3.0,61.0,0.15,Basic,Credit Card,1
+USER-2204,28.0,15.0,2.0,71.0,0.24,Basic,PayPal,1
+USER-2205,44.0,154.9,3.0,46.0,0.4,Standard,Credit Card,0
+USER-2206,44.0,154.44,3.0,32.0,0.49,Basic,Credit Card,0
+USER-2207,20.0,106.93,4.0,15.0,0.47,Basic,Bank Transfer,1
+USER-2208,30.0,49.56,5.0,44.0,0.47,Basic,Credit Card,1
+USER-2209,11.0,168.65,1.0,17.0,0.2,Basic,Bank Transfer,0
+USER-2210,58.0,63.85,0.0,41.0,0.23,Standard,Credit Card,0
+USER-2211,55.0,77.54,2.0,54.0,0.35,Basic,Bank Transfer,0
+USER-2212,28.0,90.58,2.0,111.0,0.46,,Bank Transfer,1
+USER-2213,25.0,100.8,1.0,44.0,0.07,Basic,PayPal,0
+USER-2214,39.0,107.53,5.0,,0.15,Basic,PayPal,1
+USER-2215,33.0,108.94,3.0,5.0,0.07,Standard,Credit Card,0
+USER-2216,1.0,79.94,1.0,109.0,0.31,Premium,Bank Transfer,1
+USER-2217,57.0,108.38,4.0,27.0,0.15,,Bank Transfer,0
+USER-2218,27.0,78.38,4.0,116.0,0.16,Basic,PayPal,1
+USER-2219,57.0,105.28,2.0,87.0,0.04,Basic,PayPal,0
+USER-2220,52.0,102.41,1.0,104.0,0.17,Premium,PayPal,0
+USER-2221,13.0,111.7,1.0,78.0,0.43,Basic,Bank Transfer,1
+USER-2222,41.0,107.33,2.0,79.0,0.12,Basic,PayPal,0
+USER-2223,3.0,69.51,1.0,43.0,0.35,Premium,Bank Transfer,0
+USER-2224,39.0,101.05,0.0,97.0,0.31,Premium,PayPal,0
+USER-2225,6.0,107.87,2.0,117.0,0.43,Premium,Credit Card,1
+USER-2226,8.0,39.81,1.0,31.0,0.07,Premium,Credit Card,0
+USER-2227,27.0,75.41,4.0,99.0,0.49,Premium,Credit Card,1
+USER-2228,9.0,106.28,1.0,17.0,0.29,Basic,Credit Card,1
+USER-2229,37.0,144.83,3.0,92.0,0.5,Basic,Credit Card,1
+USER-2230,33.0,113.87,1.0,83.0,0.46,Standard,PayPal,0
+USER-2231,51.0,147.03,1.0,,0.11,Standard,Credit Card,0
+USER-2232,42.0,71.06,1.0,54.0,0.03,Standard,Credit Card,0
+USER-2233,44.0,93.76,3.0,62.0,0.13,Basic,PayPal,0
+USER-2234,24.0,113.2,1.0,87.0,0.26,Basic,Bank Transfer,1
+USER-2235,15.0,15.0,2.0,32.0,0.09,Standard,PayPal,1
+USER-2236,59.0,137.88,7.0,40.0,0.08,Basic,Bank Transfer,0
+USER-2237,54.0,19.87,3.0,13.0,0.23,Basic,PayPal,0
+USER-2238,32.0,119.89,1.0,84.0,0.02,Standard,Credit Card,0
+USER-2239,32.0,109.04,1.0,35.0,0.06,Standard,PayPal,0
+USER-2240,24.0,15.0,3.0,5.0,0.21,Basic,PayPal,0
+USER-2241,41.0,,2.0,73.0,0.03,Standard,Credit Card,0
+USER-2242,52.0,135.14,0.0,,0.2,Standard,Credit Card,0
+USER-2243,49.0,127.52,3.0,70.0,0.24,Basic,PayPal,0
+USER-2244,49.0,54.17,4.0,25.0,0.23,,Credit Card,0
+USER-2245,58.0,54.13,2.0,95.0,0.43,Basic,PayPal,0
+USER-2246,52.0,102.94,2.0,22.0,0.27,Basic,Credit Card,0
+USER-2247,12.0,84.55,1.0,66.0,0.23,Premium,PayPal,0
+USER-2248,39.0,121.9,2.0,45.0,0.21,Basic,PayPal,0
+USER-2249,2.0,101.79,1.0,69.0,0.41,Standard,Credit Card,1
+USER-2250,3.0,140.41,1.0,91.0,0.45,Basic,Credit Card,1
+USER-2251,49.0,118.95,1.0,89.0,0.43,Basic,PayPal,0
+USER-2252,37.0,110.23,2.0,72.0,0.34,Standard,Bank Transfer,0
+USER-2253,49.0,72.68,1.0,119.0,0.07,Basic,Bank Transfer,1
+USER-2254,56.0,70.11,2.0,,0.14,Standard,Credit Card,0
+USER-2255,17.0,83.19,3.0,84.0,0.02,Basic,PayPal,1
+USER-2256,59.0,149.43,3.0,44.0,0.47,Basic,Credit Card,0
+USER-2257,49.0,70.78,3.0,87.0,0.33,Standard,Credit Card,0
+USER-2258,2.0,94.12,2.0,96.0,0.37,Basic,Credit Card,1
+USER-2259,2.0,15.0,0.0,75.0,0.16,Premium,PayPal,1
+USER-2260,28.0,108.65,3.0,39.0,0.42,Standard,Credit Card,0
+USER-2261,54.0,164.0,3.0,111.0,0.13,Basic,Credit Card,0
+USER-2262,23.0,52.32,3.0,54.0,0.0,Basic,PayPal,1
+USER-2263,37.0,196.11,1.0,88.0,0.19,Standard,PayPal,0
+USER-2264,32.0,91.38,3.0,75.0,0.29,Standard,Credit Card,0
+USER-2265,33.0,15.0,1.0,29.0,0.24,Basic,Credit Card,1
+USER-2266,1.0,71.51,1.0,54.0,0.43,Premium,Credit Card,0
+USER-2267,19.0,131.57,2.0,90.0,0.05,Basic,Credit Card,1
+USER-2268,2.0,154.98,4.0,16.0,0.28,Premium,PayPal,0
+USER-2269,53.0,110.13,1.0,99.0,0.26,Basic,Credit Card,0
+USER-2270,44.0,139.87,2.0,20.0,0.14,Premium,PayPal,0
+USER-2271,26.0,43.78,4.0,46.0,0.41,Standard,Bank Transfer,1
+USER-2272,32.0,61.19,4.0,67.0,0.38,Basic,Credit Card,1
+USER-2273,6.0,26.22,1.0,65.0,0.37,Basic,Bank Transfer,1
+USER-2274,32.0,63.82,2.0,58.0,0.44,Basic,Credit Card,1
+USER-2275,55.0,111.67,4.0,53.0,0.36,Premium,Credit Card,0
+USER-2276,4.0,92.44,0.0,111.0,0.12,Basic,Credit Card,1
+USER-2277,55.0,115.37,4.0,1.0,0.35,Basic,Credit Card,0
+USER-2278,11.0,52.22,5.0,81.0,0.15,Standard,Credit Card,1
+USER-2279,56.0,54.36,1.0,66.0,0.12,Standard,Credit Card,0
+USER-2280,59.0,92.16,1.0,29.0,0.04,Standard,PayPal,0
+USER-2281,17.0,63.91,1.0,84.0,0.37,Standard,Bank Transfer,1
+USER-2282,38.0,130.56,6.0,70.0,0.36,Basic,PayPal,1
+USER-2283,24.0,63.04,1.0,8.0,0.12,Premium,Credit Card,0
+USER-2284,5.0,67.66,3.0,29.0,0.37,Basic,PayPal,1
+USER-2285,52.0,99.66,2.0,112.0,0.46,Basic,PayPal,1
+USER-2286,34.0,71.37,3.0,51.0,0.05,Standard,Bank Transfer,1
+USER-2287,6.0,41.78,3.0,33.0,0.12,Standard,Bank Transfer,1
+USER-2288,22.0,46.52,2.0,3.0,0.38,Basic,Bank Transfer,0
+USER-2289,11.0,103.82,1.0,60.0,0.14,,Credit Card,1
+USER-2290,48.0,37.45,1.0,35.0,0.31,Basic,PayPal,0
+USER-2291,16.0,133.9,1.0,69.0,0.04,Basic,Credit Card,0
+USER-2292,33.0,60.84,2.0,91.0,0.23,Premium,Bank Transfer,0
+USER-2293,9.0,106.57,1.0,108.0,0.37,Basic,Credit Card,1
+USER-2294,59.0,,0.0,76.0,0.34,Basic,Credit Card,0
+USER-2295,6.0,52.97,4.0,84.0,0.41,Premium,Credit Card,1
+USER-2296,16.0,93.61,0.0,109.0,0.44,Premium,PayPal,1
+USER-2297,29.0,121.81,3.0,20.0,0.39,Standard,Credit Card,0
+USER-2298,3.0,76.34,5.0,73.0,0.34,Standard,Credit Card,1
+USER-2299,20.0,82.71,2.0,39.0,0.02,Standard,Bank Transfer,0
+USER-2300,59.0,113.26,2.0,4.0,0.27,Premium,Bank Transfer,0
+USER-2301,36.0,114.42,0.0,115.0,0.02,Premium,Credit Card,0
+USER-2302,19.0,83.65,2.0,118.0,0.4,Basic,Credit Card,1
+USER-2303,26.0,69.48,2.0,19.0,0.16,Basic,Bank Transfer,0
+USER-2304,3.0,87.89,1.0,102.0,0.28,Standard,Bank Transfer,1
+USER-2305,19.0,78.32,3.0,91.0,0.14,Standard,PayPal,1
+USER-2306,20.0,95.95,3.0,45.0,0.39,Standard,PayPal,0
+USER-2307,32.0,43.2,1.0,43.0,0.44,Standard,Credit Card,0
+USER-2308,7.0,94.7,0.0,13.0,0.2,Premium,Bank Transfer,0
+USER-2309,52.0,59.86,5.0,13.0,0.43,Basic,PayPal,0
+USER-2310,41.0,,2.0,60.0,0.13,Basic,PayPal,0
+USER-2311,33.0,61.46,2.0,57.0,0.27,Basic,Credit Card,0
+USER-2312,40.0,62.07,2.0,86.0,0.43,Basic,Bank Transfer,1
+USER-2313,39.0,100.59,2.0,92.0,0.16,Basic,PayPal,0
+USER-2314,18.0,85.5,2.0,52.0,0.48,Basic,Credit Card,1
+USER-2315,40.0,164.68,3.0,111.0,0.06,Standard,PayPal,0
+USER-2316,1.0,27.97,1.0,53.0,0.01,Premium,PayPal,1
+USER-2317,11.0,88.84,3.0,109.0,0.45,,PayPal,1
+USER-2318,28.0,,3.0,86.0,0.03,Standard,PayPal,0
+USER-2319,57.0,64.76,3.0,43.0,0.5,Basic,PayPal,0
+USER-2320,25.0,53.13,0.0,83.0,0.48,Standard,Bank Transfer,1
+USER-2321,50.0,54.52,2.0,72.0,0.07,Standard,Credit Card,0
+USER-2322,23.0,28.58,2.0,116.0,0.27,Standard,Credit Card,1
+USER-2323,31.0,132.24,3.0,72.0,0.09,Basic,Credit Card,0
+USER-2324,30.0,73.46,3.0,42.0,0.21,Basic,PayPal,0
+USER-2325,42.0,69.32,3.0,90.0,0.03,Basic,PayPal,0
+USER-2326,35.0,15.0,4.0,112.0,0.11,Standard,Bank Transfer,1
+USER-2327,7.0,34.82,4.0,115.0,0.18,Premium,PayPal,1
+USER-2328,16.0,136.29,1.0,26.0,0.22,Premium,PayPal,0
+USER-2329,26.0,,0.0,23.0,0.49,Standard,Bank Transfer,0
+USER-2330,48.0,125.83,2.0,43.0,0.4,Standard,Credit Card,0
+USER-2331,57.0,121.4,1.0,77.0,0.37,Premium,Bank Transfer,0
+USER-2332,52.0,49.98,0.0,28.0,0.27,Basic,Credit Card,0
+USER-2333,49.0,170.04,5.0,9.0,0.42,Basic,PayPal,0
+USER-2334,2.0,153.24,5.0,20.0,0.17,Premium,PayPal,1
+USER-2335,1.0,65.27,4.0,56.0,0.35,Basic,PayPal,1
+USER-2336,48.0,15.0,1.0,83.0,0.5,Premium,Credit Card,1
+USER-2337,12.0,72.52,0.0,112.0,0.16,,Credit Card,1
+USER-2338,5.0,93.34,0.0,39.0,0.34,Standard,PayPal,0
+USER-2339,37.0,65.13,2.0,51.0,0.42,Premium,Bank Transfer,0
+USER-2340,32.0,77.25,0.0,12.0,0.46,Standard,Credit Card,0
+USER-2341,59.0,56.0,5.0,79.0,0.36,Standard,Bank Transfer,1
+USER-2342,55.0,117.26,2.0,95.0,0.14,Basic,Credit Card,0
+USER-2343,9.0,87.23,1.0,55.0,0.16,Basic,PayPal,0
+USER-2344,41.0,118.3,2.0,78.0,0.01,Basic,PayPal,0
+USER-2345,35.0,127.78,2.0,11.0,0.38,,PayPal,0
+USER-2346,19.0,15.0,0.0,26.0,0.02,Basic,Bank Transfer,0
+USER-2347,48.0,58.03,2.0,42.0,0.43,Basic,PayPal,0
+USER-2348,16.0,63.16,2.0,27.0,0.06,Basic,PayPal,0
+USER-2349,3.0,175.0,1.0,11.0,0.09,Standard,Credit Card,0
+USER-2350,20.0,90.22,3.0,38.0,0.24,Premium,Credit Card,0
+USER-2351,24.0,113.44,1.0,98.0,0.37,Premium,Credit Card,0
+USER-2352,54.0,19.18,1.0,43.0,0.07,Standard,PayPal,0
+USER-2353,56.0,90.01,3.0,19.0,0.22,Premium,Credit Card,0
+USER-2354,33.0,119.24,0.0,64.0,0.24,Standard,Credit Card,0
+USER-2355,24.0,115.17,1.0,6.0,0.11,Standard,Credit Card,0
+USER-2356,52.0,106.82,2.0,46.0,0.06,Standard,Credit Card,0
+USER-2357,11.0,85.46,5.0,116.0,0.42,Basic,Credit Card,1
+USER-2358,49.0,,1.0,102.0,0.25,,Bank Transfer,0
+USER-2359,8.0,25.74,1.0,113.0,0.01,Basic,PayPal,1
+USER-2360,36.0,53.48,1.0,42.0,0.4,Basic,PayPal,0
+USER-2361,38.0,93.08,3.0,92.0,0.49,Standard,PayPal,0
+USER-2362,40.0,59.94,4.0,,0.3,Basic,Credit Card,1
+USER-2363,20.0,109.11,0.0,99.0,0.25,Basic,Bank Transfer,1
+USER-2364,35.0,101.34,2.0,104.0,0.44,Standard,Credit Card,1
+USER-2365,48.0,132.86,4.0,72.0,0.48,Basic,Credit Card,0
+USER-2366,25.0,118.54,1.0,59.0,0.38,Standard,PayPal,0
+USER-2367,35.0,92.95,2.0,52.0,0.22,Standard,Credit Card,0
+USER-2368,25.0,,5.0,118.0,0.3,Standard,PayPal,1
+USER-2369,29.0,120.18,3.0,47.0,0.35,Standard,Credit Card,0
+USER-2370,18.0,67.24,0.0,7.0,0.1,Standard,PayPal,0
+USER-2371,46.0,73.47,4.0,11.0,0.22,Standard,Credit Card,0
+USER-2372,18.0,81.61,2.0,103.0,0.41,Standard,Credit Card,1
+USER-2373,2.0,68.36,1.0,61.0,0.33,Standard,PayPal,1
+USER-2374,54.0,120.55,3.0,68.0,0.21,Standard,Credit Card,0
+USER-2375,35.0,63.04,2.0,25.0,0.33,Premium,Credit Card,0
+USER-2376,16.0,128.81,3.0,12.0,0.06,Basic,Credit Card,0
+USER-2377,41.0,72.16,1.0,26.0,0.2,,PayPal,0
+USER-2378,36.0,101.53,1.0,102.0,0.4,Premium,PayPal,0
+USER-2379,33.0,90.82,2.0,110.0,0.11,Basic,Credit Card,1
+USER-2380,4.0,50.84,3.0,12.0,0.09,Basic,Bank Transfer,1
+USER-2381,33.0,84.3,4.0,43.0,0.48,Standard,Bank Transfer,0
+USER-2382,14.0,96.68,2.0,51.0,0.1,Basic,PayPal,1
+USER-2383,21.0,82.75,2.0,117.0,0.13,Basic,PayPal,1
+USER-2384,48.0,38.01,3.0,37.0,0.48,Premium,Credit Card,0
+USER-2385,20.0,144.55,0.0,46.0,0.37,Standard,PayPal,0
+USER-2386,56.0,88.07,4.0,53.0,0.35,Basic,Credit Card,0
+USER-2387,8.0,57.2,4.0,88.0,0.43,Premium,Credit Card,1
+USER-2388,7.0,141.73,1.0,80.0,0.06,Premium,Bank Transfer,0
+USER-2389,3.0,106.61,3.0,13.0,0.35,Basic,PayPal,0
+USER-2390,17.0,42.99,2.0,89.0,0.25,Basic,Credit Card,1
+USER-2391,33.0,48.44,3.0,118.0,0.41,Premium,Credit Card,1
+USER-2392,48.0,77.22,1.0,54.0,0.25,Standard,PayPal,0
+USER-2393,12.0,95.41,2.0,57.0,0.31,Standard,Credit Card,0
+USER-2394,59.0,106.8,2.0,116.0,0.24,Premium,Credit Card,0
+USER-2395,51.0,118.26,2.0,118.0,0.24,Standard,Credit Card,0
+USER-2396,22.0,103.89,2.0,4.0,0.38,Basic,Credit Card,0
+USER-2397,55.0,132.14,4.0,75.0,0.31,Standard,PayPal,0
+USER-2398,22.0,89.44,4.0,96.0,0.32,Basic,Credit Card,1
+USER-2399,46.0,58.41,1.0,49.0,0.23,Standard,PayPal,0
+USER-2400,30.0,84.88,5.0,7.0,0.27,Standard,Credit Card,0
+USER-2401,38.0,82.59,3.0,110.0,0.37,Basic,PayPal,1
+USER-2402,38.0,15.0,4.0,11.0,0.41,Standard,Bank Transfer,1
+USER-2403,45.0,65.35,2.0,92.0,0.35,Basic,PayPal,1
+USER-2404,51.0,96.0,3.0,54.0,0.46,Basic,Bank Transfer,0
+USER-2405,54.0,70.15,3.0,105.0,0.41,Standard,Bank Transfer,1
+USER-2406,8.0,62.38,5.0,87.0,0.28,Basic,Credit Card,1
+USER-2407,27.0,116.9,0.0,45.0,0.34,Standard,PayPal,0
+USER-2408,27.0,52.92,4.0,23.0,0.46,Basic,Bank Transfer,1
+USER-2409,34.0,109.91,0.0,114.0,0.31,Standard,Credit Card,0
+USER-2410,21.0,38.35,2.0,28.0,0.41,Premium,Credit Card,0
+USER-2411,30.0,181.63,6.0,107.0,0.34,Standard,Bank Transfer,1
+USER-2412,33.0,77.45,1.0,111.0,0.28,Standard,PayPal,1
+USER-2413,28.0,73.69,5.0,57.0,0.12,Premium,Credit Card,1
+USER-2414,47.0,125.01,4.0,26.0,0.21,Basic,Credit Card,0
+USER-2415,33.0,70.35,4.0,25.0,0.48,Basic,PayPal,1
+USER-2416,5.0,135.92,1.0,54.0,0.33,Basic,PayPal,1
+USER-2417,48.0,98.01,2.0,29.0,0.28,Basic,PayPal,0
+USER-2418,19.0,80.86,0.0,83.0,0.47,Premium,PayPal,0
+USER-2419,4.0,77.12,0.0,97.0,0.29,Basic,PayPal,1
+USER-2420,35.0,127.27,4.0,36.0,0.26,Standard,PayPal,0
+USER-2421,49.0,93.07,5.0,14.0,0.38,Standard,PayPal,0
+USER-2422,17.0,100.13,1.0,78.0,0.36,Basic,PayPal,1
+USER-2423,44.0,103.94,7.0,35.0,0.1,Standard,PayPal,0
+USER-2424,28.0,89.65,2.0,30.0,0.24,Basic,Credit Card,0
+USER-2425,30.0,103.2,2.0,92.0,0.24,Standard,Credit Card,0
+USER-2426,29.0,80.86,2.0,17.0,0.19,Basic,Bank Transfer,0
+USER-2427,46.0,83.26,2.0,67.0,0.26,Premium,Credit Card,0
+USER-2428,53.0,,4.0,80.0,0.21,Premium,Credit Card,0
+USER-2429,6.0,95.42,3.0,110.0,0.1,Basic,Credit Card,1
+USER-2430,35.0,24.82,0.0,30.0,0.21,Basic,Bank Transfer,0
+USER-2431,41.0,94.92,0.0,116.0,0.04,Standard,Credit Card,0
+USER-2432,37.0,75.18,2.0,93.0,0.29,Basic,Credit Card,1
+USER-2433,24.0,98.11,3.0,45.0,0.43,Premium,Credit Card,0
+USER-2434,29.0,48.29,4.0,79.0,0.36,Standard,PayPal,1
+USER-2435,49.0,15.0,4.0,110.0,0.18,Basic,Credit Card,1
+USER-2436,46.0,72.72,2.0,89.0,0.04,Premium,Credit Card,0
+USER-2437,53.0,48.39,3.0,51.0,0.1,Standard,Credit Card,0
+USER-2438,31.0,22.68,2.0,102.0,0.27,Premium,Bank Transfer,1
+USER-2439,35.0,111.88,6.0,106.0,0.1,,Credit Card,1
+USER-2440,33.0,141.04,1.0,47.0,0.27,Basic,Credit Card,0
+USER-2441,52.0,57.11,2.0,53.0,0.12,Basic,PayPal,0
+USER-2442,21.0,82.35,2.0,64.0,0.42,Premium,Bank Transfer,1
+USER-2443,32.0,74.23,2.0,118.0,0.2,Premium,PayPal,1
+USER-2444,23.0,61.94,1.0,116.0,0.12,Basic,Bank Transfer,1
+USER-2445,33.0,108.23,4.0,38.0,0.41,Premium,Bank Transfer,0
+USER-2446,3.0,120.35,1.0,64.0,0.17,Standard,Credit Card,1
+USER-2447,18.0,54.6,2.0,87.0,0.06,Basic,PayPal,1
+USER-2448,25.0,86.57,3.0,89.0,0.29,Premium,Credit Card,1
+USER-2449,42.0,129.96,2.0,106.0,0.29,Basic,PayPal,0
+USER-2450,31.0,109.12,1.0,7.0,0.36,,Credit Card,0
+USER-2451,54.0,114.32,2.0,22.0,0.12,Basic,Credit Card,0
+USER-2452,58.0,132.88,1.0,81.0,0.22,Standard,Bank Transfer,0
+USER-2453,3.0,132.42,4.0,82.0,0.14,Basic,Credit Card,1
+USER-2454,40.0,121.0,3.0,113.0,0.04,Standard,Bank Transfer,1
+USER-2455,46.0,90.07,1.0,41.0,0.44,Standard,Credit Card,0
+USER-2456,24.0,71.61,2.0,74.0,0.36,Basic,Credit Card,1
+USER-2457,50.0,88.62,2.0,10.0,0.15,Standard,Bank Transfer,0
+USER-2458,32.0,66.3,3.0,57.0,0.3,Standard,PayPal,1
+USER-2459,47.0,16.66,2.0,7.0,0.1,Basic,PayPal,0
+USER-2460,22.0,75.22,2.0,112.0,0.45,Premium,Credit Card,1
+USER-2461,23.0,97.51,2.0,50.0,0.06,Basic,PayPal,0
+USER-2462,2.0,64.45,3.0,102.0,0.0,Standard,PayPal,1
+USER-2463,27.0,78.25,2.0,91.0,0.25,Standard,PayPal,0
+USER-2464,42.0,79.61,1.0,52.0,0.29,Standard,Credit Card,0
+USER-2465,2.0,132.49,1.0,33.0,0.29,Basic,Bank Transfer,0
+USER-2466,26.0,72.42,1.0,1.0,0.03,Basic,PayPal,0
+USER-2467,17.0,132.48,1.0,108.0,0.16,Standard,Bank Transfer,1
+USER-2468,40.0,15.0,0.0,53.0,0.25,Standard,PayPal,0
+USER-2469,33.0,132.17,1.0,60.0,0.11,Premium,PayPal,0
+USER-2470,9.0,130.41,1.0,34.0,0.44,Standard,Credit Card,0
+USER-2471,43.0,116.58,1.0,4.0,0.04,Basic,Credit Card,0
+USER-2472,54.0,,3.0,17.0,0.24,Basic,Bank Transfer,0
+USER-2473,48.0,120.66,2.0,4.0,0.35,Basic,Credit Card,0
+USER-2474,39.0,83.25,1.0,43.0,0.13,Basic,Credit Card,0
+USER-2475,29.0,15.0,1.0,118.0,0.31,Basic,Credit Card,1
+USER-2476,42.0,130.44,3.0,90.0,0.41,Basic,Credit Card,0
+USER-2477,55.0,135.55,3.0,4.0,0.1,Basic,Bank Transfer,0
+USER-2478,26.0,18.34,2.0,1.0,0.46,Basic,Bank Transfer,0
+USER-2479,35.0,91.14,1.0,71.0,0.28,Basic,Credit Card,0
+USER-2480,50.0,133.6,5.0,94.0,0.15,Basic,Credit Card,1
+USER-2481,25.0,128.06,3.0,50.0,0.22,Basic,PayPal,0
+USER-2482,24.0,114.26,1.0,73.0,0.16,Basic,PayPal,0
+USER-2483,13.0,15.0,5.0,61.0,0.36,Standard,Bank Transfer,1
+USER-2484,58.0,110.53,1.0,35.0,0.4,Basic,PayPal,0
+USER-2485,7.0,77.37,0.0,8.0,0.42,Basic,Credit Card,0
+USER-2486,57.0,119.86,1.0,24.0,0.49,Basic,PayPal,0
+USER-2487,36.0,93.97,4.0,83.0,0.4,Basic,Bank Transfer,1
+USER-2488,45.0,84.3,1.0,36.0,0.3,Basic,PayPal,0
+USER-2489,20.0,107.43,0.0,50.0,0.17,Standard,PayPal,0
+USER-2490,1.0,78.98,2.0,116.0,0.27,Standard,Credit Card,1
+USER-2491,8.0,,1.0,43.0,0.02,Basic,PayPal,1
+USER-2492,46.0,65.57,3.0,27.0,0.37,,PayPal,0
+USER-2493,16.0,28.81,6.0,32.0,0.22,Premium,Credit Card,1
+USER-2494,14.0,104.87,0.0,78.0,0.01,Basic,Credit Card,0
+USER-2495,12.0,56.79,2.0,18.0,0.03,Basic,Credit Card,1
+USER-2496,51.0,77.97,3.0,28.0,0.19,Premium,Credit Card,0
+USER-2497,23.0,95.04,2.0,29.0,0.29,Premium,Credit Card,0
+USER-2498,15.0,15.0,0.0,16.0,0.23,Basic,Credit Card,0
+USER-2499,28.0,19.85,4.0,99.0,0.31,Standard,PayPal,1
+USER-2500,34.0,74.51,1.0,47.0,0.24,Basic,Credit Card,0
+USER-2501,2.0,100.91,1.0,59.0,0.33,Basic,Credit Card,0
+USER-2502,32.0,111.04,1.0,31.0,0.11,Standard,Bank Transfer,0
+USER-2503,23.0,29.3,3.0,4.0,0.06,Basic,PayPal,1
+USER-2504,22.0,107.28,3.0,37.0,0.3,Basic,PayPal,0
+USER-2505,51.0,76.42,3.0,17.0,0.24,Premium,Credit Card,0
+USER-2506,25.0,54.09,2.0,39.0,0.01,Premium,PayPal,0
+USER-2507,58.0,62.3,1.0,,0.19,Basic,Credit Card,0
+USER-2508,22.0,113.07,2.0,46.0,0.05,Standard,Bank Transfer,0
+USER-2509,58.0,94.59,1.0,90.0,0.27,Standard,Credit Card,0
+USER-2510,58.0,86.76,3.0,48.0,0.2,Premium,PayPal,0
+USER-2511,22.0,93.52,5.0,39.0,0.31,Basic,Credit Card,1
+USER-2512,49.0,117.48,3.0,105.0,0.4,Basic,PayPal,0
+USER-2513,52.0,81.6,3.0,4.0,0.15,Basic,PayPal,0
+USER-2514,42.0,86.9,1.0,30.0,0.48,Basic,Credit Card,0
+USER-2515,6.0,124.84,6.0,30.0,0.27,Basic,Credit Card,1
+USER-2516,15.0,73.39,3.0,22.0,0.31,Standard,PayPal,0
+USER-2517,54.0,106.63,2.0,75.0,0.34,Standard,Bank Transfer,0
+USER-2518,43.0,67.37,1.0,66.0,0.33,Basic,Bank Transfer,0
+USER-2519,37.0,70.44,1.0,108.0,0.26,Standard,Credit Card,0
+USER-2520,33.0,81.36,0.0,12.0,0.21,Basic,Credit Card,0
+USER-2521,8.0,103.03,3.0,94.0,0.03,Premium,Bank Transfer,1
+USER-2522,53.0,126.8,3.0,36.0,0.01,Premium,PayPal,0
+USER-2523,44.0,88.38,3.0,18.0,0.18,Premium,PayPal,0
+USER-2524,44.0,32.51,3.0,90.0,0.17,Premium,Bank Transfer,1
+USER-2525,5.0,107.1,3.0,53.0,0.19,Basic,Bank Transfer,1
+USER-2526,39.0,170.88,2.0,71.0,0.07,Basic,PayPal,0
+USER-2527,4.0,88.8,3.0,1.0,0.37,Standard,Credit Card,1
+USER-2528,6.0,25.19,5.0,58.0,0.43,Premium,Credit Card,1
+USER-2529,45.0,90.94,1.0,90.0,0.47,Basic,PayPal,0
+USER-2530,32.0,84.89,4.0,87.0,0.25,Basic,Credit Card,1
+USER-2531,52.0,81.95,2.0,90.0,0.35,Premium,Credit Card,0
+USER-2532,30.0,118.09,1.0,109.0,0.43,Basic,Credit Card,1
+USER-2533,47.0,133.24,1.0,6.0,0.21,Basic,Credit Card,0
+USER-2534,35.0,108.93,1.0,70.0,0.15,Standard,PayPal,0
+USER-2535,55.0,80.34,2.0,44.0,0.47,Basic,PayPal,0
+USER-2536,40.0,124.4,6.0,72.0,0.26,Basic,Credit Card,1
+USER-2537,52.0,,1.0,24.0,0.25,Standard,Credit Card,0
+USER-2538,16.0,59.94,3.0,86.0,0.09,Standard,Bank Transfer,1
+USER-2539,13.0,63.84,1.0,19.0,0.05,Premium,Credit Card,0
+USER-2540,50.0,83.92,4.0,101.0,0.42,Basic,PayPal,1
+USER-2541,42.0,102.74,2.0,,0.31,Basic,Bank Transfer,0
+USER-2542,30.0,77.98,1.0,95.0,0.16,Standard,Credit Card,1
+USER-2543,19.0,53.29,1.0,101.0,0.1,Standard,PayPal,1
+USER-2544,17.0,119.12,4.0,30.0,0.28,Basic,Bank Transfer,1
+USER-2545,56.0,76.76,2.0,42.0,0.29,Standard,Credit Card,0
+USER-2546,19.0,88.57,0.0,33.0,0.1,Basic,PayPal,0
+USER-2547,28.0,104.29,2.0,74.0,0.43,Basic,Credit Card,0
+USER-2548,58.0,86.36,3.0,101.0,0.04,Basic,Credit Card,0
+USER-2549,55.0,86.51,4.0,12.0,0.18,Basic,Bank Transfer,0
+USER-2550,26.0,121.07,2.0,118.0,0.34,Basic,Bank Transfer,1
+USER-2551,37.0,90.3,2.0,94.0,0.14,Standard,PayPal,0
+USER-2552,26.0,115.2,2.0,27.0,0.41,,Credit Card,0
+USER-2553,53.0,104.06,1.0,39.0,0.37,Premium,Credit Card,0
+USER-2554,23.0,155.59,1.0,9.0,0.39,Basic,PayPal,0
+USER-2555,9.0,99.33,1.0,118.0,0.06,Basic,Credit Card,1
+USER-2556,12.0,,6.0,21.0,0.07,Basic,PayPal,1
+USER-2557,53.0,123.56,2.0,76.0,0.14,Basic,PayPal,0
+USER-2558,1.0,87.23,2.0,119.0,0.26,Standard,PayPal,1
+USER-2559,58.0,62.68,0.0,29.0,0.37,Standard,PayPal,0
+USER-2560,58.0,68.4,6.0,33.0,0.42,Standard,Credit Card,0
+USER-2561,1.0,68.74,1.0,107.0,0.35,Basic,Credit Card,1
+USER-2562,47.0,51.74,7.0,62.0,0.46,Basic,Credit Card,1
+USER-2563,34.0,96.12,4.0,117.0,0.37,Standard,PayPal,1
+USER-2564,32.0,62.97,4.0,15.0,0.15,Basic,PayPal,0
+USER-2565,54.0,91.82,1.0,2.0,0.13,Standard,PayPal,0
+USER-2566,48.0,79.45,3.0,52.0,0.35,Premium,PayPal,0
+USER-2567,25.0,83.54,1.0,103.0,0.1,Basic,Bank Transfer,0
+USER-2568,40.0,104.46,2.0,117.0,0.05,Standard,Credit Card,0
+USER-2569,45.0,66.03,1.0,,0.27,Standard,Credit Card,0
+USER-2570,53.0,107.36,0.0,54.0,0.41,,Credit Card,0
+USER-2571,1.0,139.86,1.0,18.0,0.05,Standard,PayPal,0
+USER-2572,16.0,97.01,5.0,3.0,0.4,Basic,Credit Card,1
+USER-2573,39.0,57.63,3.0,7.0,0.41,Basic,Bank Transfer,0
+USER-2574,5.0,63.47,1.0,43.0,0.24,Standard,PayPal,1
+USER-2575,22.0,76.31,4.0,82.0,0.03,Premium,Bank Transfer,1
+USER-2576,29.0,64.18,0.0,108.0,0.09,Basic,Bank Transfer,1
+USER-2577,55.0,50.31,3.0,38.0,0.35,Basic,Credit Card,0
+USER-2578,3.0,90.4,3.0,37.0,0.36,Premium,Credit Card,1
+USER-2579,12.0,77.26,0.0,58.0,0.45,Premium,PayPal,0
+USER-2580,26.0,91.64,0.0,33.0,0.29,Standard,Credit Card,0
+USER-2581,16.0,126.52,3.0,108.0,0.06,Basic,Credit Card,1
+USER-2582,51.0,76.73,3.0,59.0,0.06,Premium,PayPal,0
+USER-2583,37.0,43.51,2.0,95.0,0.36,Basic,Credit Card,1
+USER-2584,22.0,71.04,2.0,11.0,0.09,Standard,PayPal,0
+USER-2585,57.0,111.96,1.0,68.0,0.16,Basic,PayPal,0
+USER-2586,29.0,108.69,4.0,82.0,0.24,Standard,Credit Card,1
+USER-2587,14.0,103.15,2.0,68.0,0.01,Basic,Credit Card,1
+USER-2588,28.0,63.14,3.0,113.0,0.12,Basic,Credit Card,1
+USER-2589,5.0,111.32,6.0,98.0,0.2,Basic,PayPal,1
+USER-2590,47.0,119.19,1.0,93.0,0.14,Basic,Credit Card,0
+USER-2591,49.0,60.66,3.0,88.0,0.07,Standard,Bank Transfer,0
+USER-2592,30.0,83.55,3.0,22.0,0.36,Premium,Credit Card,0
+USER-2593,46.0,155.71,3.0,66.0,0.41,Premium,Credit Card,0
+USER-2594,52.0,59.1,2.0,44.0,0.13,Basic,Credit Card,0
+USER-2595,5.0,25.32,7.0,6.0,0.39,Standard,Credit Card,1
+USER-2596,12.0,133.4,1.0,42.0,0.19,Standard,Credit Card,0
+USER-2597,16.0,124.78,1.0,25.0,0.25,Basic,PayPal,0
+USER-2598,26.0,69.01,6.0,119.0,0.43,Basic,PayPal,1
+USER-2599,26.0,,3.0,57.0,0.37,Standard,Credit Card,0
+USER-2600,48.0,42.13,0.0,85.0,0.4,Premium,Credit Card,0
+USER-2601,21.0,88.11,9.0,55.0,0.07,Standard,PayPal,1
+USER-2602,39.0,125.81,2.0,16.0,0.03,Basic,PayPal,0
+USER-2603,36.0,66.01,4.0,95.0,0.45,Standard,Credit Card,1
+USER-2604,33.0,115.7,0.0,14.0,0.19,Basic,Bank Transfer,0
+USER-2605,30.0,101.23,0.0,39.0,0.14,Standard,Credit Card,0
+USER-2606,37.0,105.22,1.0,28.0,0.36,Standard,PayPal,0
+USER-2607,23.0,68.05,0.0,96.0,0.42,Basic,Credit Card,1
+USER-2608,58.0,72.59,3.0,92.0,0.43,Premium,Credit Card,0
+USER-2609,10.0,20.36,1.0,51.0,0.16,,Bank Transfer,1
+USER-2610,54.0,65.17,3.0,119.0,0.43,Premium,Credit Card,0
+USER-2611,5.0,125.72,0.0,49.0,0.02,Basic,PayPal,1
+USER-2612,36.0,52.47,3.0,9.0,0.02,Basic,Credit Card,0
+USER-2613,34.0,57.69,3.0,58.0,0.31,Basic,PayPal,1
+USER-2614,52.0,107.41,3.0,45.0,0.03,,Bank Transfer,0
+USER-2615,31.0,99.1,3.0,22.0,0.16,Basic,Credit Card,0
+USER-2616,10.0,,6.0,32.0,0.34,Standard,Bank Transfer,1
+USER-2617,58.0,44.29,2.0,69.0,0.17,Standard,PayPal,0
+USER-2618,19.0,174.74,2.0,87.0,0.09,Standard,PayPal,0
+USER-2619,58.0,42.45,4.0,69.0,0.14,Basic,PayPal,0
+USER-2620,32.0,90.4,0.0,42.0,0.23,Standard,Bank Transfer,0
+USER-2621,1.0,79.45,3.0,53.0,0.24,Basic,Credit Card,1
+USER-2622,56.0,43.47,1.0,96.0,0.39,Standard,Credit Card,0
+USER-2623,5.0,72.04,1.0,59.0,0.38,Basic,Bank Transfer,1
+USER-2624,45.0,85.82,6.0,74.0,0.23,Premium,PayPal,0
+USER-2625,4.0,62.25,2.0,,0.42,Standard,Credit Card,1
+USER-2626,16.0,117.8,1.0,15.0,0.06,Standard,PayPal,0
+USER-2627,24.0,,2.0,71.0,0.13,Basic,PayPal,0
+USER-2628,16.0,38.06,3.0,29.0,0.41,Basic,Credit Card,1
+USER-2629,55.0,35.09,5.0,111.0,0.19,Basic,Credit Card,1
+USER-2630,2.0,106.22,2.0,3.0,0.49,Premium,PayPal,0
+USER-2631,49.0,32.96,1.0,83.0,0.23,Premium,Credit Card,0
+USER-2632,28.0,96.07,5.0,10.0,0.4,Basic,PayPal,1
+USER-2633,32.0,100.56,2.0,92.0,0.2,Standard,Bank Transfer,1
+USER-2634,27.0,50.16,3.0,29.0,0.21,Standard,Credit Card,0
+USER-2635,20.0,116.18,2.0,79.0,0.19,Standard,Credit Card,0
+USER-2636,24.0,24.88,1.0,35.0,0.36,Basic,Credit Card,0
+USER-2637,12.0,95.38,1.0,6.0,0.27,Basic,Credit Card,0
+USER-2638,50.0,83.57,3.0,12.0,0.47,Basic,PayPal,0
+USER-2639,35.0,80.84,1.0,111.0,0.13,Premium,Credit Card,0
+USER-2640,33.0,43.77,1.0,38.0,0.05,Standard,PayPal,0
+USER-2641,33.0,52.2,2.0,77.0,0.2,,Credit Card,1
+USER-2642,51.0,141.66,2.0,93.0,0.31,Premium,Credit Card,0
+USER-2643,43.0,127.53,2.0,19.0,0.43,Standard,Credit Card,0
+USER-2644,37.0,110.97,2.0,67.0,0.17,Premium,Credit Card,0
+USER-2645,12.0,117.89,2.0,8.0,0.33,Standard,Credit Card,0
+USER-2646,3.0,114.61,3.0,8.0,0.18,Basic,Credit Card,1
+USER-2647,1.0,73.68,3.0,119.0,0.31,Premium,Bank Transfer,1
+USER-2648,33.0,86.67,0.0,84.0,0.44,,PayPal,0
+USER-2649,40.0,33.46,2.0,47.0,0.12,Basic,Credit Card,0
+USER-2650,10.0,81.86,3.0,4.0,0.2,Basic,Credit Card,0
+USER-2651,43.0,126.42,1.0,51.0,0.5,Basic,Credit Card,0
+USER-2652,44.0,61.88,4.0,85.0,0.43,,Credit Card,1
+USER-2653,29.0,120.81,0.0,67.0,0.28,Premium,Credit Card,0
+USER-2654,13.0,88.21,1.0,45.0,0.26,Premium,Credit Card,0
+USER-2655,12.0,36.51,2.0,8.0,0.14,Premium,Credit Card,0
+USER-2656,31.0,46.24,3.0,87.0,0.26,,Credit Card,1
+USER-2657,46.0,117.18,2.0,16.0,0.42,Basic,Credit Card,0
+USER-2658,2.0,104.34,1.0,77.0,0.34,Basic,Credit Card,1
+USER-2659,51.0,88.56,5.0,67.0,0.15,Premium,PayPal,0
+USER-2660,50.0,75.41,4.0,112.0,0.1,Basic,Credit Card,1
+USER-2661,35.0,92.37,4.0,9.0,0.13,Standard,Credit Card,0
+USER-2662,23.0,115.81,3.0,60.0,0.08,Standard,PayPal,0
+USER-2663,17.0,136.65,4.0,78.0,0.05,Basic,Bank Transfer,1
+USER-2664,26.0,138.33,2.0,77.0,0.21,Basic,Bank Transfer,1
+USER-2665,8.0,98.02,5.0,117.0,0.06,Premium,PayPal,1
+USER-2666,29.0,78.98,1.0,71.0,0.09,Premium,Credit Card,0
+USER-2667,26.0,90.12,2.0,15.0,0.27,Basic,PayPal,0
+USER-2668,10.0,103.27,4.0,71.0,0.08,Standard,PayPal,1
+USER-2669,26.0,103.13,1.0,102.0,0.03,Premium,Credit Card,0
+USER-2670,34.0,130.78,2.0,98.0,0.16,Basic,PayPal,0
+USER-2671,51.0,159.05,1.0,41.0,0.11,Basic,Bank Transfer,0
+USER-2672,41.0,77.82,6.0,22.0,0.26,Basic,Credit Card,1
+USER-2673,7.0,160.46,5.0,24.0,0.05,Standard,Credit Card,0
+USER-2674,4.0,126.03,4.0,113.0,0.38,Basic,Credit Card,1
+USER-2675,58.0,81.47,1.0,101.0,0.45,Basic,Credit Card,0
+USER-2676,53.0,137.45,2.0,44.0,0.37,Basic,Credit Card,0
+USER-2677,50.0,144.0,2.0,1.0,0.27,Standard,PayPal,0
+USER-2678,45.0,68.89,5.0,10.0,0.43,Premium,PayPal,0
+USER-2679,11.0,145.63,2.0,107.0,0.35,Premium,Credit Card,1
+USER-2680,29.0,122.63,3.0,80.0,0.01,Premium,Bank Transfer,0
+USER-2681,56.0,167.9,3.0,110.0,0.2,Standard,Credit Card,0
+USER-2682,36.0,70.16,0.0,72.0,0.43,Basic,Credit Card,0
+USER-2683,25.0,72.63,2.0,56.0,0.17,Basic,PayPal,0
+USER-2684,21.0,15.0,5.0,113.0,0.02,Premium,PayPal,1
+USER-2685,57.0,104.99,2.0,89.0,0.37,Basic,PayPal,0
+USER-2686,36.0,98.13,2.0,50.0,0.4,Basic,Bank Transfer,0
+USER-2687,10.0,65.3,1.0,12.0,0.08,Standard,PayPal,0
+USER-2688,37.0,82.14,0.0,89.0,0.27,Basic,Bank Transfer,0
+USER-2689,9.0,39.11,3.0,81.0,0.1,Basic,Credit Card,1
+USER-2690,24.0,126.95,2.0,60.0,0.36,Premium,PayPal,0
+USER-2691,35.0,67.86,3.0,26.0,0.14,Premium,Bank Transfer,0
+USER-2692,49.0,193.29,3.0,110.0,0.16,Basic,PayPal,0
+USER-2693,35.0,78.85,2.0,112.0,0.42,Premium,Credit Card,0
+USER-2694,48.0,58.41,1.0,78.0,0.24,Standard,PayPal,0
+USER-2695,36.0,70.57,1.0,41.0,0.33,Standard,PayPal,0
+USER-2696,18.0,35.58,5.0,36.0,0.2,Basic,Credit Card,1
+USER-2697,49.0,101.88,1.0,23.0,0.15,Basic,Bank Transfer,0
+USER-2698,39.0,70.3,2.0,43.0,0.31,Standard,Credit Card,0
+USER-2699,32.0,124.59,2.0,6.0,0.08,,Credit Card,0
+USER-2700,24.0,75.38,0.0,111.0,0.19,Standard,Bank Transfer,1
+USER-2701,23.0,133.46,0.0,69.0,0.1,Basic,Credit Card,0
+USER-2702,32.0,111.51,3.0,43.0,0.35,Basic,Credit Card,0
+USER-2703,37.0,86.0,1.0,25.0,0.47,Premium,PayPal,0
+USER-2704,12.0,140.31,4.0,18.0,0.5,Basic,PayPal,1
+USER-2705,49.0,118.33,4.0,62.0,0.23,Standard,Credit Card,0
+USER-2706,55.0,188.12,1.0,13.0,0.13,Basic,Bank Transfer,0
+USER-2707,13.0,70.67,6.0,43.0,0.22,Basic,PayPal,1
+USER-2708,23.0,87.68,1.0,78.0,0.42,Standard,PayPal,1
+USER-2709,25.0,139.9,2.0,28.0,0.1,Standard,PayPal,0
+USER-2710,35.0,30.98,3.0,18.0,0.48,Basic,PayPal,1
+USER-2711,41.0,131.09,1.0,59.0,0.17,Basic,Credit Card,0
+USER-2712,30.0,,1.0,60.0,0.49,Premium,Credit Card,0
+USER-2713,17.0,53.91,1.0,63.0,0.42,Basic,PayPal,1
+USER-2714,49.0,37.29,4.0,57.0,0.4,Standard,Bank Transfer,1
+USER-2715,20.0,61.46,1.0,92.0,0.16,Premium,Credit Card,1
+USER-2716,48.0,15.0,2.0,51.0,0.0,,PayPal,0
+USER-2717,25.0,67.87,0.0,56.0,0.19,Premium,Bank Transfer,0
+USER-2718,22.0,106.79,1.0,27.0,0.15,Basic,Credit Card,0
+USER-2719,13.0,68.33,3.0,32.0,0.02,,Credit Card,1
+USER-2720,59.0,133.59,3.0,111.0,0.25,Basic,Credit Card,0
+USER-2721,19.0,143.1,4.0,9.0,0.2,Premium,PayPal,0
+USER-2722,49.0,129.65,2.0,104.0,0.32,Basic,Credit Card,0
+USER-2723,36.0,,2.0,96.0,0.31,Basic,Credit Card,0
+USER-2724,12.0,15.0,1.0,84.0,0.06,Premium,PayPal,1
+USER-2725,41.0,60.37,3.0,92.0,0.49,Standard,PayPal,0
+USER-2726,19.0,80.03,1.0,97.0,0.09,Standard,Credit Card,1
+USER-2727,12.0,53.71,2.0,68.0,0.22,Basic,Credit Card,1
+USER-2728,9.0,,3.0,46.0,0.24,Standard,PayPal,0
+USER-2729,7.0,141.35,1.0,98.0,0.41,Basic,Bank Transfer,1
+USER-2730,28.0,27.4,4.0,112.0,0.05,Basic,Bank Transfer,1
+USER-2731,14.0,148.41,1.0,,0.21,Standard,PayPal,0
+USER-2732,31.0,115.97,3.0,26.0,0.31,Basic,Credit Card,0
+USER-2733,52.0,94.39,0.0,,0.11,Premium,Credit Card,0
+USER-2734,19.0,60.02,1.0,6.0,0.31,Premium,Credit Card,0
+USER-2735,58.0,54.41,3.0,80.0,0.46,Standard,Credit Card,0
+USER-2736,47.0,28.08,2.0,24.0,0.5,Premium,PayPal,0
+USER-2737,16.0,145.09,3.0,48.0,0.02,Standard,Credit Card,0
+USER-2738,53.0,138.82,2.0,103.0,0.12,Basic,Credit Card,0
+USER-2739,5.0,35.78,0.0,94.0,0.16,Standard,Bank Transfer,1
+USER-2740,35.0,65.66,2.0,45.0,0.2,Basic,Credit Card,0
+USER-2741,12.0,100.16,2.0,13.0,0.12,Basic,Credit Card,0
+USER-2742,25.0,74.52,4.0,69.0,0.1,Premium,Credit Card,1
+USER-2743,52.0,17.85,3.0,25.0,0.48,Standard,PayPal,0
+USER-2744,59.0,61.98,1.0,20.0,0.46,Premium,PayPal,0
+USER-2745,21.0,153.29,1.0,118.0,0.02,Basic,Credit Card,1
+USER-2746,36.0,64.35,2.0,82.0,0.17,Standard,PayPal,0
+USER-2747,53.0,79.28,2.0,111.0,0.2,Basic,PayPal,0
+USER-2748,23.0,44.92,2.0,,0.12,Standard,Bank Transfer,1
+USER-2749,16.0,105.57,2.0,66.0,0.31,Standard,Bank Transfer,1
+USER-2750,57.0,89.03,2.0,74.0,0.32,Standard,Bank Transfer,0
+USER-2751,39.0,59.03,1.0,119.0,0.43,Basic,PayPal,0
+USER-2752,45.0,39.34,1.0,45.0,0.37,Basic,Credit Card,0
+USER-2753,53.0,134.16,4.0,114.0,0.27,Basic,Credit Card,1
+USER-2754,42.0,28.81,0.0,47.0,0.33,Standard,Credit Card,0
+USER-2755,58.0,102.63,2.0,63.0,0.14,Premium,PayPal,0
+USER-2756,39.0,15.0,3.0,76.0,0.3,Basic,Bank Transfer,1
+USER-2757,14.0,109.75,3.0,111.0,0.24,Standard,PayPal,1
+USER-2758,31.0,118.96,5.0,77.0,0.07,Premium,Credit Card,0
+USER-2759,58.0,123.32,1.0,114.0,0.12,Standard,PayPal,0
+USER-2760,5.0,79.36,3.0,111.0,0.15,Standard,Bank Transfer,1
+USER-2761,35.0,140.44,2.0,55.0,0.46,Premium,PayPal,0
+USER-2762,23.0,165.77,3.0,75.0,0.12,Basic,Bank Transfer,1
+USER-2763,29.0,73.74,2.0,19.0,0.14,Basic,Bank Transfer,0
+USER-2764,43.0,69.21,0.0,35.0,0.18,Basic,Bank Transfer,0
+USER-2765,11.0,90.22,5.0,103.0,0.33,Premium,PayPal,1
+USER-2766,18.0,68.28,4.0,53.0,0.06,Premium,PayPal,0
+USER-2767,47.0,63.16,2.0,26.0,0.48,,Credit Card,0
+USER-2768,12.0,66.21,1.0,110.0,0.43,Basic,Credit Card,1
+USER-2769,9.0,145.05,0.0,14.0,0.29,Basic,PayPal,0
+USER-2770,10.0,112.02,3.0,118.0,0.34,Basic,Credit Card,1
+USER-2771,58.0,68.17,1.0,45.0,0.01,Basic,Bank Transfer,0
+USER-2772,44.0,15.0,1.0,44.0,0.17,Standard,Credit Card,0
+USER-2773,17.0,30.94,2.0,,0.4,Premium,Bank Transfer,1
+USER-2774,38.0,102.62,0.0,105.0,0.04,Premium,Credit Card,0
+USER-2775,7.0,15.0,5.0,65.0,0.14,Standard,Credit Card,1
+USER-2776,46.0,95.25,3.0,51.0,0.29,Basic,Bank Transfer,0
+USER-2777,13.0,47.71,0.0,43.0,0.13,Basic,Credit Card,1
+USER-2778,40.0,88.21,3.0,119.0,0.47,Basic,Credit Card,1
+USER-2779,42.0,87.23,1.0,86.0,0.07,Standard,Credit Card,0
+USER-2780,9.0,89.22,0.0,23.0,0.4,Premium,PayPal,0
+USER-2781,50.0,71.2,1.0,56.0,0.25,Basic,Credit Card,0
+USER-2782,27.0,70.05,1.0,118.0,0.38,Basic,PayPal,1
+USER-2783,58.0,59.77,1.0,19.0,0.16,Basic,PayPal,0
+USER-2784,2.0,101.94,0.0,82.0,0.26,Basic,PayPal,1
+USER-2785,5.0,113.18,1.0,76.0,0.43,Standard,PayPal,1
+USER-2786,29.0,42.34,2.0,55.0,0.23,Basic,PayPal,0
+USER-2787,37.0,83.19,4.0,92.0,0.18,Standard,Credit Card,1
+USER-2788,38.0,91.88,3.0,92.0,0.27,Premium,Bank Transfer,0
+USER-2789,19.0,91.43,1.0,60.0,0.36,Standard,Credit Card,0
+USER-2790,8.0,,4.0,59.0,0.22,Basic,PayPal,1
+USER-2791,48.0,70.93,1.0,33.0,0.47,Basic,Credit Card,0
+USER-2792,45.0,94.77,4.0,19.0,0.15,Standard,Bank Transfer,0
+USER-2793,1.0,106.63,3.0,28.0,0.24,Basic,Credit Card,1
+USER-2794,22.0,,1.0,52.0,0.38,Basic,Credit Card,0
+USER-2795,52.0,102.71,3.0,49.0,0.34,Standard,PayPal,0
+USER-2796,17.0,119.66,1.0,37.0,0.43,Standard,PayPal,0
+USER-2797,7.0,20.22,0.0,26.0,0.5,Standard,Credit Card,1
+USER-2798,25.0,118.02,2.0,99.0,0.21,Basic,PayPal,0
+USER-2799,45.0,96.98,0.0,98.0,0.06,Premium,PayPal,0
+USER-2800,4.0,46.09,1.0,99.0,0.02,Basic,Bank Transfer,1
